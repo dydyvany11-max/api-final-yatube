@@ -1,3 +1,1 @@
-from django.test import TestCase
-
-# Create your tests here.
+"""API integration tests are stored in the root tests directory."""
