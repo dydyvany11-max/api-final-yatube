@@ -1,3 +1,1 @@
-from django.test import TestCase
-
-# Create your tests here.
+"""Model and API fixtures are stored in the root tests directory."""
